@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yao Elom Jean-Paul KAPOU Data Scientist (Junior)</title>
+  <meta name="description" content="Portfolio professionnel — débutant Data Scientist. Projets, compétences, contact." />
+
+  <!-- Google Fonts (utiliser local si nécessaire) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#0f1724; /* dark blue */
+      --card:#0b1220;
+      --muted:#94a3b8;
+      --accent:#06b6d4; /* cyan */
+      --glass: rgba(255,255,255,0.03);
+      --radius:14px;
+      color-scheme: dark;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,var(--bg),#071021);color:#e6eef6}
+
+    header{display:flex;align-items:center;justify-content:space-between;padding:28px 36px;gap:18px}
+    .brand{display:flex;gap:14px;align-items:center}
+    .avatar{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700}
+    .brand h1{font-size:18px;margin:0}
+    .brand p{margin:0;color:var(--muted);font-size:13px}
+
+    nav{display:flex;gap:12px}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:10px;font-weight:600}
+    nav a:hover{background:var(--glass);color:#fff}
+
+    main{max-width:1100px;margin:28px auto;padding:24px}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center;margin-bottom:28px}
+    .hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:28px;border-radius:var(--radius);backdrop-filter: blur(6px);box-shadow: 0 6px 30px rgba(2,6,23,0.6)}
+    .headline{font-size:28px;margin:0 0 8px}
+    .sub{color:var(--muted);margin-bottom:18px}
+    .cta{display:flex;gap:10px}
+    .btn{background:linear-gradient(90deg,var(--accent),#7c3aed);padding:10px 14px;border-radius:12px;color:#021; font-weight:700;text-decoration:none}
+    .outline{border:1px solid rgba(255,255,255,0.06);padding:10px 14px;border-radius:12px;color:var(--muted);text-decoration:none}
+
+    /* Skills + Projects */
+    .grid{display:grid;grid-template-columns:1fr 420px;gap:20px}
+
+    .skills{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .skill{background:var(--card);padding:10px;border-radius:12px}
+    .skill h4{margin:0 0 6px}
+    .skill p{margin:0;color:var(--muted);font-size:13px}
+
+    .projects{display:grid;gap:12px}
+    .project-card{background:linear-gradient(180deg, rgba(255,255,255,0.015), transparent);padding:14px;border-radius:12px;display:flex;gap:12px;align-items:center}
+    .project-card img{width:92px;height:64px;border-radius:8px;object-fit:cover}
+    .project-meta{flex:1}
+    .project-meta h3{margin:0 0 6px;font-size:16px}
+    .project-meta p{margin:0;color:var(--muted);font-size:13px}
+    .tags{margin-top:8px;display:flex;gap:8px;flex-wrap:wrap}
+    .tag{font-size:12px;padding:6px 8px;border-radius:10px;background:rgba(255,255,255,0.02);color:var(--muted)}
+
+    /* Right column */
+    .side{position:sticky;top:24px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:16px;border-radius:12px}
+    .contact-list{display:flex;flex-direction:column;gap:8px}
+
+    /* Footer */
+    footer{max-width:1100px;margin:26px auto;padding:18px;color:var(--muted);font-size:13px}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;}
+      .grid{grid-template-columns:1fr}
+      .hero-card{order:2}
+    }
+
+    /* Small helpers */
+    .muted{color:var(--muted)}
+    .small{font-size:13px}
+
+    /* Modal */
+    .modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(2,6,23,0.6);z-index:60}
+    .modal.show{display:flex}
+    .modal-card{background:#071224;padding:18px;border-radius:12px;max-width:760px;width:94%}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="avatar"> <img src="Image_prof.jpeg"></div>
+      <div>
+        <h1>Yao Elom Jean-Paul KAPOU</h1>
+        <p>Débutant · Data Scientist-Python • SQL • Machine Learning</p>
+      </div>
+    </div>
+
+    <nav>
+      <a href="#about">À propos</a>
+      <a href="#projects">Projets</a>
+      <a href="#skills">Compétences</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-card">
+        <h2 class="headline">Bonjour — je suis Jean-Paul, Data Scientist en devenir</h2>
+        <p class="sub">J'aide à transformer des données brutes en insights actionnables. Je travaille principalement avec Python, pandas, scikit-learn et SQL. Ce portfolio se construit au fil de mes projets.</p>
+        <div class="cta">
+          <a class="btn" href="#projects">Voir mes projets</a>
+          <a class="outline" href="#contact">Me contacter</a>
+        </div>
+
+        <hr style="margin:16px 0;border:none;border-top:1px solid rgba(255,255,255,0.03)">
+
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <div class="small muted">📫 email: <strong>yaoelomjeanpaulkapou@outlook.fr</strong></div>
+          <div class="small muted">💼 GitHub: <strong>https://github.com/Elom2501</strong></div>
+        </div>
+      </div>
+
+      <aside class="side">
+        <div class="card" style="margin-bottom:12px">
+          <h3 style="margin:0 0 8px">Résumé</h3>
+          <p class="muted small">Étudiant / Junior en Data Science — Passion pour l'analyse de données, la visualisation et le machine learning. Recherche opportunités de stage ou projets freelance.</p>
+        </div>
+
+        <div class="card">
+          <h3 style="margin:0 0 8px">Contacts rapides</h3>
+          <div class="contact-list">
+            <a class="outline" href="mailto:yaoelomjeanpaulkapou@outlook.fr">Envoyer un e-mail</a>
+            <a class="outline" href="https://github.com/Elom2501" target="_blank">Voir GitHub</a>
+            <a class="outline" href="#contact">Formulaire</a>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="about" class="hero-card" style="margin-bottom:20px">
+      <h2>À propos de moi</h2>
+      <p class="muted">Je suis en formation en data science. J'aime résoudre des problèmes réels avec des données : nettoyage, EDA, feature engineering, modélisation et déploiement simple. Ce portfolio contient des projets (notebooks, scripts et dashboards) que je complète régulièrement.</p>
+    </section>
+
+    <div class="grid">
+      <section>
+        <div id="projects" class="hero-card">
+          <h2>Projets</h2>
+
+          <div class="projects">
+            <!-- Project 1 -->
+            <article class="project-card" data-tech="python,ml,sql">
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="capture projet">
+              <div class="project-meta">
+                <h3>Analyse des ventes Notebook</h3>
+                <p class="muted">Exploration des ventes, segmentation clients et modèle de prédiction du churn. (pandas, scikit-learn, matplotlib)</p>
+                <div class="tags">
+                  <span class="tag">Python</span>
+                  <span class="tag">pandas</span>
+                  <span class="tag">scikit-learn</span>
+                </div>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:8px">
+                <button class="btn" data-action="view" data-title="Analyse des ventes">Détails</button>
+                <a class="outline small" href="https://github.com/Elom2501" target="_blank">Voir sur GitHub</a>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card" data-tech="sql,etl">
+              <img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="capture projet">
+              <div class="project-meta">
+                <h3>Pipeline ETL Base scolaire</h3>
+                <p class="muted">Construction d'un pipeline d'ingestion et transformation SQL + Airflow (prototype).</p>
+                <div class="tags">
+                  <span class="tag">SQL</span>
+                  <span class="tag">ETL</span>
+                  <span class="tag">Airflow</span>
+                </div>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:8px">
+                <button class="btn" data-action="view" data-title="Pipeline ETL">Détails</button>
+                <a class="outline small" href="https://github.com/Elom2501" target="_blank">Voir sur GitHub</a>
+              </div>
+            </article>
+
+            <!-- Project 3 (placeholder) -->
+            <article class="project-card" data-tech="viz">
+              <img src="data:image/jpeg;base64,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" alt="capture projet">
+              <div class="project-meta">
+                <h3>Dashboard interactif</h3>
+                <p class="muted">Dashboard de KPIs construit avec Dash / Streamlit (prototype, hébergement possible).</p>
+                <div class="tags">
+                  <span class="tag">Plotly</span>
+                  <span class="tag">Streamlit</span>
+                  <span class="tag">Dash</span>
+                </div>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:8px">
+                <button class="btn" data-action="view" data-title="Dashboard interactif">Détails</button>
+                <a class="outline small" href="https://github.com/Elom2501" target="_blank">Voir sur GitHub</a>
+              </div>
+            </article>
+
+          </div>
+
+        </div>
+
+        <div class="hero-card" id="skills" style="margin-top:18px">
+          <h2>Compétences</h2>
+          <div class="skills" style="margin-top:10px">
+            <div class="skill">
+              <h4>Langages</h4>
+              <p class="muted">Python, SQL, R (base), Bash</p>
+            </div>
+            <div class="skill">
+              <h4>ML & Libraries</h4>
+              <p class="muted">scikit-learn, pandas, numpy, TensorFlow (début)</p>
+            </div>
+            <div class="skill">
+              <h4>Visualisation</h4>
+              <p class="muted">matplotlib, seaborn, plotly, dash</p>
+            </div>
+            <div class="skill">
+              <h4>Outils</h4>
+              <p class="muted">Git, Docker (base), Jupyter, Streamlit</p>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <aside>
+        <div class="card">
+          <h3>Expérience & Formation</h3>
+          <p class="muted small">Étudiant en science physique à l'Université de Lomé</p>
+          <hr>
+          <p>Projets universitaires et personnelles. Formation en cours : ALX African Data Science , Data Engineer-DataCamp </p>
+          <hr>
+          <ul class="muted small">
+            <li>Licence Physique Fondamentalle</li>
+            <li>Bootcamp / MOOC : FreeCodeCamp, Coursera , TDEV_DataCamp</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h3>Compétences techniques (notes)</h3>
+          <p class="muted small">Tu peux remplacer par un graphique ou barres de progression si tu veux.</p>
+        </div>
+
+        <div class="card" style="margin-top:12px" id="contact">
+          <h3>Contact</h3>
+          <form id="contactForm">
+            <label class="small muted">Nom</label>
+            <input type="text" id="name" placeholder="Ton nom" style="width:100%;padding:8px;margin:6px 0;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+            <label class="small muted">Email</label>
+            <input type="email" id="email" placeholder="ton@email.com" style="width:100%;padding:8px;margin:6px 0;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+            <label class="small muted">Message</label>
+            <textarea id="message" rows="4" placeholder="Message" style="width:100%;padding:8px;margin:6px 0;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit"></textarea>
+            <button type="submit" class="btn" style="width:100%">Envoyer</button>
+            <p id="formMsg" class="small muted" style="margin-top:8px" aria-live="polite"></p>
+          </form>
+        </div>
+
+      </aside>
+    </div>
+
+    <!-- Modal for project details -->
+    <div id="modal" class="modal" role="dialog" aria-hidden="true">
+      <div class="modal-card">
+        <h3 id="modalTitle"></h3>
+        <p id="modalBody" class="muted small"></p>
+        <div style="margin-top:12px;display:flex;gap:8px;justify-content:flex-end">
+          <a id="modalGithub" class="outline small" href="#" target="_blank">Voir sur GitHub</a>
+          <button id="modalClose" class="btn">Fermer</button>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <div style="display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto">
+      <div class="muted">© 2025 Elom KAPOU — Data Scientist (Junior)</div>
+      <div class="muted">Made with ♥ • Portfolio template</div>
+    </div>
+  </footer>
+
+  <script>
+    // Compatible ES5 JS minimal pour interactions : modal et formulaire
+    document.addEventListener('DOMContentLoaded', function () {
+      var modal = document.getElementById('modal');
+      var modalTitle = document.getElementById('modalTitle');
+      var modalBody = document.getElementById('modalBody');
+      var modalGithub = document.getElementById('modalGithub');
+      var modalClose = document.getElementById('modalClose');
+
+      var viewButtons = document.querySelectorAll('[data-action="view"]');
+      for (var i = 0; i < viewButtons.length; i++) {
+        (function (btn) {
+          btn.addEventListener('click', function () {
+            var title = btn.getAttribute('data-title') || 'Détail du projet';
+            if (modalTitle) { modalTitle.textContent = title; }
+            if (modalBody) {
+              modalBody.textContent = 'Description détaillée du projet "' + title + '". Ajoute ici le contexte, les jeux de données utilisés, l\\'approche, les métriques et un lien vers le notebook ou le repo GitHub.';
+            }
+            if (modalGithub) { modalGithub.href = '#'; }
+            if (modal) {
+              modal.classList.add('show');
+              modal.setAttribute('aria-hidden', 'false');
+            }
+          });
+        })(viewButtons[i]);
+      }
+
+      if (modalClose) {
+        modalClose.addEventListener('click', function () {
+          if (modal) {
+            modal.classList.remove('show');
+            modal.setAttribute('aria-hidden', 'true');
+          }
+        });
+      }
+
+      if (modal) {
+        modal.addEventListener('click', function (e) {
+          if (e.target === modal) {
+            modal.classList.remove('show');
+            modal.setAttribute('aria-hidden', 'true');
+          }
+        });
+      }
+
+      // Formulaire : validation simple (client-side)
+      var form = document.getElementById('contactForm');
+      var formMsg = document.getElementById('formMsg');
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var name = (document.getElementById('name') || {}).value;
+          var email = (document.getElementById('email') || {}).value;
+          var message = (document.getElementById('message') || {}).value;
+          name = name ? name.trim() : '';
+          email = email ? email.trim() : '';
+          message = message ? message.trim() : '';
+          if (!name || !email || !message) {
+            if (formMsg) { formMsg.textContent = 'Veuillez remplir tous les champs.'; }
+            return;
+          }
+          if (formMsg) { formMsg.textContent = 'Merci — message prêt à être envoyé (intègre un backend pour l\\'envoi).'; }
+          form.reset();
+        });
+      }
+
+      // Quick tests / diagnostics (logs)
+      function runQuickTests() {
+        var tests = [];
+        tests.push({ name: 'modalExists', pass: !!document.getElementById('modal') });
+        tests.push({ name: 'contactFormExists', pass: !!document.getElementById('contactForm') });
+        var passCount = 0;
+        for (var t = 0; t < tests.length; t++) {
+          var result = tests[t];
+          if (result.pass) { passCount++; }
+          try {
+            console.log('Quick test:', result.name, result.pass ? 'PASS' : 'FAIL');
+          } catch (ignore) { /* ignore console issues */ }
+        }
+        try { console.log('Quick tests summary: ' + passCount + '/' + tests.length + ' passed.'); } catch (ignore) {}
+      }
+      runQuickTests();
+    });
+  </script>
+</body>
+</html>
